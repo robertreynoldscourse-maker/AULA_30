@@ -1,0 +1,75 @@
+cisp,regiao,munic,hom_culposo,flag
+16,Capital,Rio de Janeiro,885,Maiores
+17,Capital,Rio de Janeiro,529,Maiores
+21,Capital,Rio de Janeiro,1033,Maiores
+22,Capital,Rio de Janeiro,614,Maiores
+32,Capital,Rio de Janeiro,763,Maiores
+33,Capital,Rio de Janeiro,776,Maiores
+34,Capital,Rio de Janeiro,861,Maiores
+35,Capital,Rio de Janeiro,1456,Maiores
+36,Capital,Rio de Janeiro,1024,Maiores
+38,Capital,Rio de Janeiro,529,Maiores
+50,Baixada Fluminense,Itaguaí,712,Maiores
+54,Baixada Fluminense,Belford Roxo,542,Maiores
+56,Baixada Fluminense,Nova Iguaçu,601,Maiores
+58,Baixada Fluminense,Nova Iguaçu,1064,Maiores
+59,Baixada Fluminense,Duque de Caxias,957,Maiores
+60,Baixada Fluminense,Duque de Caxias,1295,Maiores
+64,Baixada Fluminense,São João de Meriti,701,Maiores
+71,Interior,Itaboraí,724,Maiores
+71,Interior,Itaboraí;Tanguá,570,Maiores
+72,Grande Niterói,São Gonçalo,655,Maiores
+73,Grande Niterói,São Gonçalo,549,Maiores
+74,Grande Niterói,São Gonçalo,1233,Maiores
+75,Grande Niterói,São Gonçalo,645,Maiores
+78,Grande Niterói,Niterói,541,Maiores
+82,Grande Niterói,Maricá,818,Maiores
+93,Interior,Volta Redonda,620,Maiores
+110,Interior,Teresópolis,815,Maiores
+118,Interior,Araruama,723,Maiores
+119,Interior,Rio Bonito,550,Maiores
+123,Interior,Macaé,779,Maiores
+124,Interior,Saquarema,546,Maiores
+125,Interior,São Pedro da Aldeia,580,Maiores
+128,Interior,Rio das Ostras,573,Maiores
+134,Interior,Campos dos Goytacazes,1740,Maiores
+146,Interior,Campos dos Goytacazes,992,Maiores
+151,Interior,Nova Friburgo,618,Maiores
+166,Interior,Angra dos Reis,766,Maiores
+1,Capital,Rio de Janeiro,90,Menores
+7,Capital,Rio de Janeiro,8,Menores
+11,Capital,Rio de Janeiro,8,Menores
+12,Capital,Rio de Janeiro,93,Menores
+13,Capital,Rio de Janeiro,56,Menores
+45,Capital,Rio de Janeiro,6,Menores
+51,Baixada Fluminense,Paracambi,123,Menores
+55,Baixada Fluminense,Queimados;Japeri,27,Menores
+70,Interior,Tanguá,103,Menores
+92,Interior,Rio das Flores,23,Menores
+94,Interior,Piraí;Pinheiral,29,Menores
+97,Interior,Mendes,34,Menores
+98,Interior,Engenheiro Paulo de Frontin,32,Menores
+100,Interior,Porto Real;Quatis,118,Menores
+101,Interior,Pinheiral,41,Menores
+104,Interior,São José do Vale do Rio Preto,58,Menores
+111,Interior,Sumidouro,45,Menores
+112,Interior,Carmo,38,Menores
+129,Interior,Iguaba Grande,80,Menores
+132,Interior,Arraial do Cabo,75,Menores
+135,Interior,Itaocara,85,Menores
+137,Interior,Miracema,66,Menores
+138,Interior,Laje do Muriaé,18,Menores
+139,Interior,Porciúncula,28,Menores
+140,Interior,Natividade;Varre-Sai,66,Menores
+142,Interior,Cambuci,47,Menores
+143,Interior,Itaperuna;São José de Ubá;Cardoso Moreira;Italva,125,Menores
+144,Interior,Bom Jesus de Itabapoana,124,Menores
+146,Interior,Campos dos Goytacazes;São Francisco de Itabapoana,48,Menores
+148,Interior,Cardoso Moreira;Italva,102,Menores
+152,Interior,Duas Barras,57,Menores
+153,Interior,Cantagalo,77,Menores
+154,Interior,Cordeiro;Macuco,122,Menores
+155,Interior,São Sebastião do Alto,68,Menores
+156,Interior,Santa Maria Madalena,44,Menores
+157,Interior,Trajano de Morais,44,Menores
+168,Interior,Rio Claro,110,Menores
